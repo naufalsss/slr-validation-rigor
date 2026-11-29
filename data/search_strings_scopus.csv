@@ -1,0 +1,14 @@
+id,scopus_TITLE-ABS-KEY_string,records
+1,"(""hiring trend"" OR ""labor market"" OR ""job demand"") AND (""random forest"") AND (classification OR prediction)",38
+2,"(""permutation importance"" OR ""feature importance"" OR ""ablation"") AND (""random forest"") AND (""labor market"" OR employment OR recruitment)",49
+3,"(""synthetic data"" OR ""synthetic dataset"") AND (recruitment OR ""human resources"" OR ""job"") AND (classification OR ""baseline"")",79
+4,"(""job postings"" OR ""job vacancies"") AND (""machine learning"") AND (""skill demand"" OR ""skills"")",46
+5,"(""employee attrition"" OR ""employee turnover"") AND (""random forest"")",68
+6,"(""employability"" OR ""job placement"") AND (""random forest"" OR ""tree-based"")",36
+7,"(""automation risk"" OR ""computerisation"" OR ""job displacement"") AND (""random forest"" OR ""machine learning"") AND (occupations OR jobs)",55
+8,"(""student employability"" OR ""graduate employability"") AND (""random forest"" OR ""machine learning"")",42
+9,"(""job recommendation"" OR ""job matching"") AND (""machine learning"" OR ""random forest"")",42
+10,"(""job postings"" OR ""job advertisements"") AND (classification OR ""random forest"")",100
+11,"(""recruitment"" OR ""hiring"" OR ""candidate selection"") AND (""explainable AI"" OR SHAP) AND (""machine learning"")",65
+12,"(""HR analytics"" OR ""human resources"") AND (""data leakage"" OR ""class imbalance"" OR ""feature importance"")",74
+,TOTAL,694
