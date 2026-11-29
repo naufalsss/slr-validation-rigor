@@ -1,7 +1,7 @@
-# Replication materials: Validation Rigor in Machine Learning for Workforce Prediction
+# Replication materials: Accuracy Without Assurance (ML for Workforce Prediction)
 
 Supplementary data and code for the systematic review and meta-analysis
-*Validation Rigor in Machine Learning for Workforce Prediction: A Systematic Review and Meta-Analysis*
+*Accuracy Without Assurance: A Systematic Review and Meta-Analysis of Validation Rigor and Benchmark Dependence in Machine Learning for Workforce Prediction*
 (S. F. Pane, M. N. Murfid, M. A. Ashidiqi, M. R. Ichsani, A. D. S. Y. Sinaga; Universitas Logistik dan Bisnis Internasional, Bandung).
 
 ## What is in this repository

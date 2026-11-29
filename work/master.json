@@ -430,7 +430,7 @@
    "n_test": null,
    "family": "Deep learning",
    "model": "KAN",
-   "acc": 0.813,
+   "acc": 0.79,
    "auc": null,
    "f1": null,
    "note": ""

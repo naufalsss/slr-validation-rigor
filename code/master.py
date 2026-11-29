@@ -31,7 +31,7 @@ R=[
 (28,'Attrition & turnover','IBM HR benchmark','IBM HR Analytics',1470,'both',441,'Boosting','XGBoost',0.853,0.773,0.425,'external cross-dataset validation'),
 (29,'Attrition & turnover','IBM HR benchmark','IBM HR Analytics',1470,'cv',1470,'Bagging (RF)','RF',0.9352,None,0.9322,''),
 (30,'Unemployment & public employment services','Administrative/national survey','Catalan PES administrative records',None,'holdout',None,'Bagging (RF)','RF',None,0.735,None,'rule-based model AUC 0.593'),
-(31,'Job postings & labour-market intelligence','Web job postings/resumes','AI vs GenAI job postings',9357,'holdout',None,'Deep learning','KAN',0.813,None,None,''),
+(31,'Job postings & labour-market intelligence','Web job postings/resumes','AI vs GenAI job postings',9357,'holdout',None,'Deep learning','KAN',0.79,None,None,''),
 (32,'Recruitment & matching','Organisational/proprietary','South-Asian applicant profiles with MBTI',None,'holdout',14208,'Boosting','XGBoost',0.743,0.84,0.75,''),
 (33,'Attrition & turnover','IBM HR benchmark','IBM HR Analytics (augmented)',1540,'holdout',None,'Hybrid/stacked ensemble','Bayesian-optimised stacking',0.988,None,0.985,''),
 (34,'Graduate employability & placement','Public (other Kaggle)','MBA placement dataset',215,'holdout',None,'Kernel/instance-based','SVM',0.90,None,0.88,''),

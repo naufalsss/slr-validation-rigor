@@ -16,7 +16,7 @@ def box(x,y,w,h,t,fc='white',fs=7.2,bold=False):
 def arr(x1,y1,x2,y2): ax.annotate('',xy=(x2,y2),xytext=(x1,y1),arrowprops=dict(arrowstyle='-|>',lw=0.8,color='black'))
 for (y,h,lab) in [(76,22,'Identification'),(18,56,'Screening'),(0,16,'Included')]:
     box(0,y,6,h,'',fc='#dbe5f1'); ax.text(3,y+h/2,lab,rotation=90,ha='center',va='center',fontsize=8,fontweight='bold')
-box(8,80,40,18,'Records identified from Scopus\n(TITLE-ABS-KEY; 12 search strings;\nsearch run from 3 Nov 2026)\n(n = 694)')
+box(8,80,40,18,'Records identified from Scopus\n(TITLE-ABS-KEY; 12 search strings;\nsearched 3–6 Nov 2026)\n(n = 694)')
 box(54,78,44,20,'Records removed before screening:\nDuplicate records (n = 78)\nOutside 2016–2026 (n = 18)\nSource not ranked Q1–Q4 in SJR (n = 31)\nRecords without abstract (n = 0)',fs=6.8)
 arr(48,89,54,89)
 box(8,60,40,10,'Records screened (title/abstract)\n(n = 567)'); arr(28,80,28,70)
