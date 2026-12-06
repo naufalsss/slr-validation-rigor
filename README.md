@@ -2,7 +2,7 @@
 
 Supplementary data and code for the systematic review and meta-analysis
 *Accuracy Without Assurance: A Systematic Review and Meta-Analysis of Validation Rigor and Benchmark Dependence in Machine Learning for Workforce Prediction*
-(S. F. Pane, M. N. Murfid, M. A. Ashidiqi, M. R. Ichsani, A. D. S. Y. Sinaga; Universitas Logistik dan Bisnis Internasional, Bandung).
+(M. N. Murfid, M. A. Ashidiqi, M. R. Ichsani, A. D. S. Y. Sinaga; Universitas Logistik dan Bisnis Internasional, Bandung).
 
 ## What is in this repository
 
@@ -38,10 +38,10 @@ Requirements: Python 3, numpy, pandas, scipy, matplotlib.
 ## Notes on the data
 
 - Indicators reflect what each study *reported*. A practice that was performed but not described is coded as absent.
-- Data extraction and coding were carried out by one author (M. N. Murfid), assisted by the supervising author (S. F. Pane). There was no independent second coder, so inter-rater agreement was not computed.
+- Initial data extraction was assisted by an agent based on a large language model (Claude, Anthropic), which proposed the extracted values. Two authors (M. A. Ashidiqi and M. R. Ichsani) verified the values against the full texts, and coding was supervised by M. N. Murfid. There was no independent second coder, so inter-rater agreement was not computed.
 - The review protocol was not registered.
 - Meta-analysis of reported accuracy: logit scale, REML, 39 studies with a derivable effective sample size; some hold-out test sizes were imputed (20% of the sample) and a sensitivity analysis excludes them.
 
 ## License
 
-To be chosen by the authors before publication (a common choice: CC BY 4.0 for the data, MIT for the code).
+Code is released under the MIT license (see `LICENSE`). Unless a file states otherwise, the data files are shared under the same terms.
